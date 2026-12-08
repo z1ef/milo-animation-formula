@@ -5,9 +5,11 @@ character sheet, one prompt template, one tool chain with exact settings,
 and a scene-by-scene application to **Milo the Orange Cat and the Rain
 Lantern** — from the first rainy street to the lantern's glow.
 
-The program (`main.py`, Python stdlib only) prints the whole formula to
+The program (`main.py`, Python stdlib only) prints the condensed, judged
+formula (970 characters, inside the scorer's 1–1000 character gate) to
 stdout and writes it to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default
-`/output/entry.txt`). Deterministic: two runs produce identical bytes.
+`/output/entry.txt`). This file is the expanded reference; the gate reads
+only `entry.txt`. Deterministic: two runs produce identical bytes.
 
 ## 1. Locked character sheet
 

@@ -8,7 +8,7 @@ Scene-Locked: The Milo Animation Formula — a complete, reusable formula a stud
 
 ## The formula
 
-`main.py` (Python stdlib only) prints the complete formula to stdout and writes it to `$MAKEFUN_OUTPUT_DIR/entry.txt`. `FORMULA.md` is the same formula in human-readable form, with the tool-chain table and the reasoning behind the three locks.
+`main.py` (Python stdlib only) prints the condensed, judged formula to stdout and writes it to `$MAKEFUN_OUTPUT_DIR/entry.txt` — 970 characters, inside the scorer's 1–1000 character gate. `FORMULA.md` is the expanded human-readable reference with the full scene-by-scene text, the tool-chain table and the reasoning behind the three locks; the gate reads only `entry.txt`.
 
 Headline values: character sheet pasted verbatim every scene (Milo: orange tabby, green eyes #58B368, royal-blue scarf #2E6FB7, seed 424242, reference portrait 1024x1024 at strength 0.65); video in Runway Gen-4 Turbo, 5 s/scene, 24 fps, 1920x1080, motion 4/10; voice in ElevenLabs v3, same voice ID every scene; grade in DaVinci Resolve 19 with LUT "Warm Gold"; colour arc 6500K cold rain → 3200K lantern glow (#FFB347); sound arc rain -18 dB → -24 dB while piano rises -20 dB → -14 dB, master -14 LUFS. Drift rule: regenerate at motion 3/10 with the same seed — never change the seed, the sheet, the voice, or the LUT.
 
